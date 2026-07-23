@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+    background-color: rgb(69, 69, 77);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+@import url('https://googleapis.com');
+
+@theme {
+    /* --font-[utility-name]: 'Font Name', fallback; */
+    --font-poppins: 'Poppins', sans-serif;
+    --font-random: 'Lucida Sans', sans-sarif;
+}
